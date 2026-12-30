@@ -1,0 +1,17 @@
+.DS_Store
+*.tmp
+*.xml
+!.note.xml
+*.html
+*.txt
+*.pdf
+*.upload
+/.*.mk
+/.refcache/
+/.venv/
+/.gems/
+/lib
+/node_modules/
+/versioned/
+/presentations/
+/AI_POLICY.md
